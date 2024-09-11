@@ -1,4 +1,5 @@
 Exchange contact information with everyone on your team: for both standard messaging (email) and emergency situations (phone #).
+
 **Done**
 
 Determine a time for team meetings that is agreeable to everyone on the team.

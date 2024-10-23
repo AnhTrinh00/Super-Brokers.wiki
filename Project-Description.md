@@ -1,4 +1,4 @@
-Team Member:
+Team Members:
 - Emi Anyakpor
 - Edwin F Medina
 - Mahhad Soherwardey (Team Leader)

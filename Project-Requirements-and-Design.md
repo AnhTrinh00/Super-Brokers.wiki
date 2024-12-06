@@ -48,13 +48,6 @@ A chatbot for user queries like stock forecasts, recommendations, and portfolio 
 Alerts & Notifications:
 Configurable alerts for stock price movements, news sentiment changes, and AI recommendations.
 
-# TECHNOLOGIES:
-
-UI Framework: Material UI, Bootstrap, Tailwind CSS
-State Management: Redux / Vuex
-Data Handling: Axios or Fetch API for communication with the backend
-Realtime Data
-
 Backend (Server Side)
 Framework: Node.js with Express
 
@@ -66,6 +59,10 @@ AI Models Integration:
 Handle requests to the AI models for predictions, sentiment analysis, and personalized recommendations.
 
 # TECHNOLOGIES:
+UI Framework: Material UI, Bootstrap, Tailwind CSS
+State Management: Redux / Vuex
+Data Handling: Axios or Fetch API for communication with the backend
+Realtime Data
 Web Framework: Express.js
 Data Fetching: Axios/Fetch API for calling Finnhub API.
 AI Model Access: Python APIs or external GenAI services.

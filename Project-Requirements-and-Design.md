@@ -1,4 +1,4 @@
-Core Features:
+# CORE FEATURES:
 Stock Price & Company Data:
 Use the Finnhub API to pull company profiles, stock prices, and financial data.
 Display real-time and historical data for various stocks.
@@ -23,18 +23,19 @@ News Summarization:
 Use GenAI to summarize key financial news and trends that may affect specific stocks. This could include summarizing complex news articles into digestible highlights for users.
 Sentiment-Based Trading Strategy:
 Develop a feature where the app recommends or automatically suggests trades based on news sentiment. If a company has positive sentiment, the app could suggest a "Buy" recommendation or the opposite for negative sentiment.
-Tech Stack:
+
+# TECH STACK:
 Frontend: React.js
 Backend: Node.js/Express for handling API requests and server-side logic.
 Database: MongoDB for user data and portfolio tracking.
 AI Integration: Python for AI models (stock predictions, news summarization) or third-party AI services like OpenAI’s GPT for language-based features.
 APIs: Finnhub API for stock data, news sentiment, etc.
 
-ARCHITECTURE: 
+# ARCHITECTURE: 
 Frontend (Client Side)
 Framework: React / Vue.js / Angular
 
-Features:
+# FEATURES:
 
 Dashboard:
 Displays company profiles, stock prices, portfolio performance, and AI-driven insights.
@@ -47,7 +48,7 @@ A chatbot for user queries like stock forecasts, recommendations, and portfolio 
 Alerts & Notifications:
 Configurable alerts for stock price movements, news sentiment changes, and AI recommendations.
 
-Technologies:
+# TECHNOLOGIES:
 
 UI Framework: Material UI, Bootstrap, Tailwind CSS
 State Management: Redux / Vuex
@@ -57,26 +58,14 @@ Realtime Data
 Backend (Server Side)
 Framework: Node.js with Express
 
-API Layer:
+# API LAYER:
 Finnhub API Integration:
 Fetch stock data, company profiles, news, and sentiment analysis.
 Cache data (Redis or in-memory caching) to reduce redundant API calls.
 AI Models Integration:
 Handle requests to the AI models for predictions, sentiment analysis, and personalized recommendations.
 
-Core Features:
-Portfolio Management:
-CRUD operations for users' portfolios (buy, sell, view portfolio).
-Calculate portfolio gains/losses and provide historical performance data.
-AI Recommendations:
-Route requests to GenAI models (e.g., for stock predictions, personalized suggestions).
-News Aggregation:
-Fetch news articles related to stocks, summarize using GenAI, and store them in the database.
-Authentication & Authorization:
-User login/registration using JWT.
-User permissions for accessing portfolio and trade simulation features.
-
-Technologies:
+# TECHNOLOGIES:
 Web Framework: Express.js
 Data Fetching: Axios/Fetch API for calling Finnhub API.
 AI Model Access: Python APIs or external GenAI services.
@@ -97,7 +86,7 @@ Machine Learning: TensorFlow, PyTorch, scikit-learn
 NLP: OpenAI API, Hugging Face Transformers
 Database Layer
 
-Primary Database: PostgreSQL / MongoDB
+Primary Database: MongoDB
 User Data: User profiles, portfolios, transaction history, and preferences.
 Stock Data: Company profiles, historical prices, and news articles (caching as necessary).
 AI Insights: Store AI-generated insights, predictions, and recommendations for each user.
